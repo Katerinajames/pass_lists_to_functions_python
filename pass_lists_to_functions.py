@@ -1,29 +1,23 @@
 
-def  listmodification(list):
- for i in range(len(list)):
-     list[i]=list[i]+10
+ def list_modification(numbers):
+    for i in range(len(numbers)):
+        numbers[i] = numbers[i] + 10
 
-list=[1,2,3,4]
-
+numbers = [1, 2, 3, 4]
 print("Print list without modification")
-for i in range(len(list)):
-	print(list[i])
+for item in numbers:
+    print(item)
 
-listmodification(list )
-print("Print list after  modification")	
-	
-for i in range(len(list)):
-  print(list[i])	
-print("Print the first element of the list before  modification")
+list_modification(numbers)
+print("Print list after modification")
+for item in numbers:
+    print(item)
 
-print (list[0])
-list[0]+=100
-print("Print the first element of the list after   modification")
-
-print (list[0])
-
-
- 
+print("Print the first element of the list before modification")
+print(numbers[0])
+numbers[0] += 100
+print("Print the first element of the list after modification")
+print(numbers[0])
 	 
 	 
 
